@@ -1,3 +1,5 @@
-# Welcome
-Here's you can find out:
-1. [Examples](https://github.com/TheSergePage/Unicoder/wiki/Examples)
+### How to use?
+
+```c++
+u32string result = Converter::ProcessObject<wchar_t, char32_t>(L"Hello mate!")
+```
